@@ -1,0 +1,43 @@
+{
+  "info": {
+    "_postman_id": "a77f15e7-f859-43be-a988-28509f86d1dc",
+    "name": "Contatos",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "53088877",
+    "_collection_link": "https://go.postman.co/collection/53088877-a77f15e7-f859-43be-a988-28509f86d1dc?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Criar contato",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "Lista de contato",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "Atualizar contatos",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "Deletar contato",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    }
+  ]
+}
